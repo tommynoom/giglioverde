@@ -143,7 +143,60 @@
   .social a { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border-radius: 50%; color: var(--cream-dim); transition: transform .2s; }
   .social a:hover { transform: scale(1.1); }
   .social svg { width: 22px; height: 22px; }
-  </style>
+  /* menu-servizi */
+.menu-servizi { position: relative; }
+.menu-servizi > summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; -webkit-user-select: none; user-select: none; white-space: nowrap; transition: border-color .2s, color .2s; }
+.menu-servizi > summary::-webkit-details-marker { display: none; }
+.menu-servizi > summary::marker { content: ''; }
+.menu-servizi .freccia { width: 11px; height: 8px; flex-shrink: 0; transition: transform .2s; }
+.menu-servizi[open] .freccia { transform: rotate(180deg); }
+.ms-pannello { position: absolute; top: calc(100% + 14px); width: 590px; max-width: calc(100vw - 24px); box-shadow: 0 24px 60px rgba(0,0,0,0.5); text-align: left; }
+.ms-pannello ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; }
+.ms-pannello li { margin: 0; padding: 0; }
+.ms-pannello li::before { content: none; }
+.ms-pannello li a { display: block; padding: 10px; text-decoration: none; white-space: normal; transition: background .2s; }
+.ms-pannello li a:hover, .ms-pannello li a:focus-visible { background: rgba(224,189,116,0.09); outline: none; }
+.ms-pannello li b { display: block; font-weight: 400; line-height: 1.18; }
+.ms-pannello li small { display: block; margin-top: 3px; line-height: 1.35; }
+.ms-tutti { display: block; text-decoration: none; }
+.menu-servizi > summary { font-family: 'Manrope', sans-serif; font-size: 0.82rem; font-weight: 700; color: var(--cream); padding: 8px 14px 8px 16px; border: 1px solid rgba(224,189,116,0.55); border-radius: 100px; }
+.menu-servizi > summary:hover, .menu-servizi[open] > summary { border-color: var(--gold); color: var(--gold); }
+.menu-servizi > summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.ms-pannello { right: 0; z-index: 150; background: #13241a; border: 1px solid rgba(224,189,116,0.35); border-radius: 16px; padding: 18px 14px 14px; }
+.ms-titolo { margin: 0 10px 10px; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.ms-pannello li a { border-radius: 10px; }
+.ms-pannello li b { font-family: 'Instrument Serif', serif; font-size: 1.16rem; color: var(--cream); }
+.ms-pannello li small { font-family: 'Manrope', sans-serif; font-size: 0.76rem; color: var(--cream-dim); }
+.ms-pannello li a[aria-current="page"] b { color: var(--gold); }
+.ms-tutti { margin: 10px 10px 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.82rem; font-weight: 600; color: var(--gold); }
+.ms-tutti:hover { color: var(--gold-soft); }
+.nav-r { display: flex; align-items: center; gap: 18px; }
+.bb-corto { display: none; }
+/* le regole delle domande frequenti (details, summary con +) non devono toccare il menu */
+nav details.menu-servizi { border: 0; padding: 0; margin: 0; }
+nav .menu-servizi > summary { line-height: 1; justify-content: flex-start; }
+nav .menu-servizi > summary::after, nav .menu-servizi[open] > summary::after { content: none; display: none; }
+@media screen and (max-width: 640px) {
+  .menu-servizi { position: static; }
+  .menu-servizi > summary { padding: 8px 12px; gap: 6px; }
+  .ms-pannello { left: 12px; right: 12px; width: auto; max-width: none; top: calc(100% + 8px); max-height: calc(100vh - 100px); max-height: calc(100dvh - 100px); overflow-y: auto; }
+  .ms-pannello ul { grid-template-columns: 1fr; }
+  .nav-r { gap: 8px; }
+  .bb-lungo { display: none; }
+  .bb-corto { display: inline; }
+  /* telefono: logo, social, Servizi e Chiama stanno su una riga; Chiama diventa l'icona del telefono */
+  body > nav { padding-left: 14px; padding-right: 14px; gap: 10px; }
+  .logo { font-size: 1.2rem; gap: 8px; }
+  .logo-riga .social a { width: 28px; height: 28px; }
+  .menu-servizi > summary { padding: 7px 11px; }
+  .nav-call { font-size: 0; width: 38px; height: 38px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
+  .nav-call::before { content: ''; width: 18px; height: 18px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23101d14' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2'/%3E%3C/svg%3E") center / contain no-repeat; }
+}
+@media screen and (max-width: 350px) {
+  .logo-riga .social { display: none; }
+}
+  /* /menu-servizi */
+</style>
 <script type="application/ld+json">
 [
   {
@@ -207,13 +260,32 @@
   }
 ]
 </script>
+<script>if('scrollRestoration' in history)history.scrollRestoration='manual';window.addEventListener('pageshow',function(){if(!location.hash)window.scrollTo(0,0);});</script>
 </head>
 <body>
 
 <nav>
   <span class="logo-riga"><a href="/" class="logo"><svg class="giglio" viewBox="4 4 52 58" aria-hidden="true" focusable="false"><g fill="#f3eee2"><path d="M30 4C33.8 13 35.8 20 35.8 26.5C35.8 31.5 33.6 35.5 30 38C26.4 35.5 24.2 31.5 24.2 26.5C24.2 20 26.2 13 30 4Z"/><path d="M24.6 28.5C19 25.5 12.5 25 8.5 28.5C4 32.5 4 40.5 8.5 44C10.5 45.5 13 45.8 14.8 45C11.5 42.5 10.5 38 12.5 34.5C14.3 31.4 19 29.6 24.6 28.5Z"/><path d="M35.4 28.5C41 25.5 47.5 25 51.5 28.5C56 32.5 56 40.5 51.5 44C49.5 45.5 47 45.8 45.2 45C48.5 42.5 49.5 38 47.5 34.5C45.7 31.4 41 29.6 35.4 28.5Z"/><path d="M27.6 44.3H32.4C33.8 51 35.8 57 38.4 62H21.6C24.2 57 26.2 51 27.6 44.3Z"/></g><rect x="18.6" y="39.4" width="22.8" height="5" rx="2.5" fill="#e0bd74"/></svg><span>Il Giglio <i>Verde</i></span></a><span class="social"><a href="https://www.facebook.com/GiglioVerdeGiardini" target="_blank" rel="noopener" aria-label="Il Giglio Verde su Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M13.4 24v-8.5h2.8l.4-3.3h-3.2v-2.1c0-1 .3-1.6 1.7-1.6h1.7V5.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V24z"/></svg></a><a href="https://www.instagram.com/giglioverdegiardini" target="_blank" rel="noopener" aria-label="Il Giglio Verde su Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><radialGradient id="ig-grad" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#ig-grad)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="16.4" cy="7.6" r="1" fill="#fff"/></svg></a></span></span>
   <div class="nav-r">
-    <a href="/#settori" class="back-btn">Tutti i servizi</a>
+    <!-- menu-servizi -->
+    <details class="menu-servizi">
+      <summary>Servizi<svg class="freccia" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="ms-pannello">
+        <p class="ms-titolo">Tutti i nostri servizi</p>
+        <ul>
+          <li><a href="/#progettazione"><b>Progettazione giardini</b><small>Progetto con rendering e realizzazione</small></a></li>
+          <li><a href="/manutenzione-giardini-firenze.html"><b>Manutenzione giardini</b><small>Prati, siepi, potature e cura annuale</small></a></li>
+          <li><a href="/facciate-cotto-pietra-firenze.html"><b>Facciate, cotto e pietra</b><small>Pulizia, protezione, muratura e facciate</small></a></li>
+          <li><a href="/oliveti-raccolta-olive-firenze.html" aria-current="page"><b>Oliveti e raccolta olive</b><small>Potatura, raccolta e trinciatura</small></a></li>
+          <li><a href="/antizanzare-firenze.html"><b>Antizanzare</b><small>Trappole a CO₂ e trattamenti mirati</small></a></li>
+          <li><a href="/luci-natalizie-firenze.html"><b>Luci di Natale e da esterno</b><small>Per case, ville, aziende ed eventi</small></a></li>
+          <li><a href="/prodotti-giardino-firenze.html"><b>Prodotti per il giardino</b><small>Terricci, concimi, vasi e case in legno</small></a></li>
+          <li><a href="/sculture-acciaio-firenze.html"><b>Sculture in acciaio</b><small>Opere su misura, catalogo in PDF</small></a></li>
+        </ul>
+        <a class="ms-tutti" href="/#settori">Vedi tutti i settori →</a>
+      </div>
+    </details>
+    <!-- /menu-servizi -->
     <a href="tel:+393287217116" class="nav-call">Chiama</a>
   </div>
 </nav>
@@ -342,5 +414,23 @@
   });
 })();
 </script>
+<!-- menu-servizi-js -->
+<script>
+/* menu a tendina Servizi: si chiude toccando fuori, scegliendo una voce o con Esc */
+(function () {
+  var tendine = Array.prototype.slice.call(document.querySelectorAll('details.menu-servizi'));
+  if (!tendine.length) return;
+  document.addEventListener('click', function (e) {
+    tendine.forEach(function (d) {
+      if (d.open && (!d.contains(e.target) || (e.target.closest && e.target.closest('.ms-pannello a')))) d.open = false;
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    tendine.forEach(function (d) { if (d.open) { d.open = false; d.querySelector('summary').focus(); } });
+  });
+})();
+</script>
+<!-- /menu-servizi-js -->
 </body>
 </html>

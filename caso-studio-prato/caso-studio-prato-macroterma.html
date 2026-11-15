@@ -56,9 +56,27 @@
     </label>
 
     <nav class="site-nav">
-      <a href="https://giglioverde.com/#servizi">Servizi</a>
-      <a href="https://giglioverde.com/#perche">Perché noi</a>
-      <a href="https://giglioverde.com/#prodotti">Prodotti</a>
+      <!-- menu-servizi -->
+      <details class="menu-servizi">
+        <summary>Servizi<svg class="freccia" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="ms-pannello">
+          <p class="ms-titolo">Tutti i nostri servizi</p>
+          <ul>
+            <li><a href="https://giglioverde.com/#progettazione"><b>Progettazione giardini</b><small>Progetto con rendering e realizzazione</small></a></li>
+            <li><a href="https://giglioverde.com/manutenzione-giardini-firenze.html"><b>Manutenzione giardini</b><small>Prati, siepi, potature e cura annuale</small></a></li>
+            <li><a href="https://giglioverde.com/facciate-cotto-pietra-firenze.html"><b>Facciate, cotto e pietra</b><small>Pulizia, protezione, muratura e facciate</small></a></li>
+            <li><a href="https://giglioverde.com/oliveti-raccolta-olive-firenze.html"><b>Oliveti e raccolta olive</b><small>Potatura, raccolta e trinciatura</small></a></li>
+            <li><a href="https://giglioverde.com/antizanzare-firenze.html"><b>Antizanzare</b><small>Trappole a CO₂ e trattamenti mirati</small></a></li>
+            <li><a href="https://giglioverde.com/luci-natalizie-firenze.html"><b>Luci di Natale e da esterno</b><small>Per case, ville, aziende ed eventi</small></a></li>
+            <li><a href="https://giglioverde.com/prodotti-giardino-firenze.html"><b>Prodotti per il giardino</b><small>Terricci, concimi, vasi e case in legno</small></a></li>
+            <li><a href="https://giglioverde.com/sculture-acciaio-firenze.html"><b>Sculture in acciaio</b><small>Opere su misura, catalogo in PDF</small></a></li>
+          </ul>
+          <a class="ms-tutti" href="https://giglioverde.com/#settori">Vedi tutti i settori →</a>
+        </div>
+      </details>
+      <!-- /menu-servizi -->
+      <a href="https://giglioverde.com/#impresa">L'impresa</a>
+      <a href="https://giglioverde.com/prodotti-giardino-firenze.html">Prodotti</a>
       <a href="https://giglioverde.com/#consigli">Blog</a>
       <a href="https://giglioverde.com/#contatti" class="nav-cta">Preventivo gratuito</a>
     </nav>
@@ -945,5 +963,23 @@
   });
 })();
 </script>
+<!-- menu-servizi-js -->
+<script>
+/* menu a tendina Servizi: si chiude toccando fuori, scegliendo una voce o con Esc */
+(function () {
+  var tendine = Array.prototype.slice.call(document.querySelectorAll('details.menu-servizi'));
+  if (!tendine.length) return;
+  document.addEventListener('click', function (e) {
+    tendine.forEach(function (d) {
+      if (d.open && (!d.contains(e.target) || (e.target.closest && e.target.closest('.ms-pannello a')))) d.open = false;
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    tendine.forEach(function (d) { if (d.open) { d.open = false; d.querySelector('summary').focus(); } });
+  });
+})();
+</script>
+<!-- /menu-servizi-js -->
 </body>
 </html>

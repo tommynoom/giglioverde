@@ -581,6 +581,47 @@ main > section { position: relative; }
   .social a { width: 28px; }
   .apri-menu { padding: 10px; }
 }
+/* menu-servizi */
+.menu-servizi { position: relative; }
+.menu-servizi > summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; -webkit-user-select: none; user-select: none; white-space: nowrap; transition: border-color .2s, color .2s; }
+.menu-servizi > summary::-webkit-details-marker { display: none; }
+.menu-servizi > summary::marker { content: ''; }
+.menu-servizi .freccia { width: 11px; height: 8px; flex-shrink: 0; transition: transform .2s; }
+.menu-servizi[open] .freccia { transform: rotate(180deg); }
+.ms-pannello { position: absolute; top: calc(100% + 14px); width: 590px; max-width: calc(100vw - 24px); box-shadow: 0 24px 60px rgba(0,0,0,0.5); text-align: left; }
+.ms-pannello ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; }
+.ms-pannello li { margin: 0; padding: 0; }
+.ms-pannello li::before { content: none; }
+.ms-pannello li a { display: block; padding: 10px; text-decoration: none; white-space: normal; transition: background .2s; }
+.ms-pannello li a:hover, .ms-pannello li a:focus-visible { background: rgba(224,189,116,0.09); outline: none; }
+.ms-pannello li b { display: block; font-weight: 400; line-height: 1.18; }
+.ms-pannello li small { display: block; margin-top: 3px; line-height: 1.35; }
+.ms-tutti { display: block; text-decoration: none; }
+.menu { align-items: center; }
+.menu .voce-servizi { position: relative; }
+.menu-servizi > summary { font: 600 15px/1 var(--sans); color: var(--crema); padding: 11px 14px; border: 1px solid var(--linea-oro); border-radius: 2px; }
+.menu-servizi > summary:hover, .menu-servizi[open] > summary { border-color: var(--oro); color: var(--oro); }
+.menu-servizi > summary:focus-visible { outline: 2px solid var(--oro); outline-offset: 3px; }
+.ms-pannello { left: 0; top: calc(100% + 20px); z-index: 80; background: var(--bosco-2); border: 1px solid var(--linea-oro); border-radius: 4px; padding: 20px 16px 16px; }
+.ms-titolo { margin: 0 10px 10px; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--oro); font-weight: 700; }
+.menu .ms-pannello li a { padding: 10px; border-radius: 3px; font-size: inherit; color: inherit; }
+.ms-pannello li b { font-family: var(--serif); font-size: 21px; color: var(--crema); }
+.ms-pannello li small { font-size: 13px; color: var(--crema-2); }
+.menu .ms-tutti { margin: 10px 10px 0; padding: 14px 0 0; border-top: 1px solid var(--linea); font-size: 14px; font-weight: 600; color: var(--oro); white-space: normal; }
+.menu .ms-tutti:hover { color: var(--crema); }
+/* telefono: nel pannello del menu la voce Servizi si apre a fisarmonica */
+.menu-servizi-m > summary { list-style: none; display: flex; align-items: center; gap: 14px; cursor: pointer; font-family: var(--serif); font-size: 34px; line-height: 1.25; color: var(--crema); padding: 5px 0; -webkit-user-select: none; user-select: none; }
+.menu-servizi-m > summary::-webkit-details-marker { display: none; }
+.menu-servizi-m > summary::marker { content: ''; }
+.menu-servizi-m .freccia { width: 18px; height: 12px; color: var(--oro); flex-shrink: 0; transition: transform .2s; }
+.menu-servizi-m[open] .freccia { transform: rotate(180deg); }
+.menu-servizi-m[open] > summary { color: var(--oro); }
+.pannello-menu .menu-servizi-m ul { margin: 6px 0 12px; padding-left: 16px; border-left: 1px solid var(--linea-oro); display: grid; gap: 0; }
+.pannello-menu .menu-servizi-m ul a { font-family: var(--sans); font-size: 18px; line-height: 1.3; padding: 9px 0; }
+.pannello-menu .menu-servizi-m ul a b { display: block; font-weight: 600; color: var(--crema); }
+.pannello-menu .menu-servizi-m ul a small { display: block; margin-top: 2px; font-size: 13.5px; font-weight: 400; color: var(--crema-2); }
+.pannello-menu .menu-servizi-m .ms-tutti { display: block; margin: 0 0 14px 17px; font-size: 15px; font-weight: 600; color: var(--oro); text-decoration: none; }
+/* /menu-servizi */
 </style>
 </head>
 <body>
@@ -603,11 +644,28 @@ main > section { position: relative; }
     <span class="social"><a href="https://www.facebook.com/GiglioVerdeGiardini" target="_blank" rel="noopener" aria-label="Il Giglio Verde su Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M13.4 24v-8.5h2.8l.4-3.3h-3.2v-2.1c0-1 .3-1.6 1.7-1.6h1.7V5.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V24z"/></svg></a><a href="https://www.instagram.com/giglioverdegiardini" target="_blank" rel="noopener" aria-label="Il Giglio Verde su Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><radialGradient id="ig-grad" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#ig-grad)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="16.4" cy="7.6" r="1" fill="#fff"/></svg></a></span>
     <nav aria-label="Principale">
       <ul class="menu">
+        <li class="voce-servizi"><!-- menu-servizi -->
+          <details class="menu-servizi">
+            <summary>Servizi<svg class="freccia" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="ms-pannello">
+              <p class="ms-titolo">Tutti i nostri servizi</p>
+              <ul>
+                <li><a href="#progettazione"><b>Progettazione giardini</b><small>Progetto con rendering e realizzazione</small></a></li>
+                <li><a href="/manutenzione-giardini-firenze.html"><b>Manutenzione giardini</b><small>Prati, siepi, potature e cura annuale</small></a></li>
+                <li><a href="/facciate-cotto-pietra-firenze.html"><b>Facciate, cotto e pietra</b><small>Pulizia, protezione, muratura e facciate</small></a></li>
+                <li><a href="/oliveti-raccolta-olive-firenze.html"><b>Oliveti e raccolta olive</b><small>Potatura, raccolta e trinciatura</small></a></li>
+                <li><a href="/antizanzare-firenze.html"><b>Antizanzare</b><small>Trappole a CO₂ e trattamenti mirati</small></a></li>
+                <li><a href="/luci-natalizie-firenze.html"><b>Luci di Natale e da esterno</b><small>Per case, ville, aziende ed eventi</small></a></li>
+                <li><a href="/prodotti-giardino-firenze.html"><b>Prodotti per il giardino</b><small>Terricci, concimi, vasi e case in legno</small></a></li>
+                <li><a href="/sculture-acciaio-firenze.html"><b>Sculture in acciaio</b><small>Opere su misura, catalogo in PDF</small></a></li>
+              </ul>
+              <a class="ms-tutti" href="#settori">Vedi tutti i settori →</a>
+            </div>
+          </details>
+          <!-- /menu-servizi --></li>
         <li><a href="#contatti">Contatti</a></li>
         <li id="menu-luci-desktop" hidden><a href="#luci-natale" style="color:var(--oro)">🎄 Luci di Natale</a></li>
         <li id="menu-olio-desktop" hidden><a href="#offerta-mese" style="color:var(--oro)">🫒 Olio nuovo</a></li>
-        <li><a href="#settori">Settori</a></li>
-        <li><a href="#progettazione">Progettazione</a></li>
         <li><a href="#impresa">L'impresa</a></li>
         <li><a href="#lavori">Lavori</a></li>
         <li><a href="#consigli">Blog</a></li>
@@ -625,10 +683,25 @@ main > section { position: relative; }
   </div>
   <nav aria-label="Menu del telefono">
     <ul>
+      <!-- menu-servizi-m -->
+      <li class="voce-servizi-m"><details class="menu-servizi-m">
+        <summary>Servizi<svg class="freccia" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <ul>
+          <li><a href="#progettazione"><b>Progettazione giardini</b><small>Progetto con rendering e realizzazione</small></a></li>
+          <li><a href="/manutenzione-giardini-firenze.html"><b>Manutenzione giardini</b><small>Prati, siepi, potature e cura annuale</small></a></li>
+          <li><a href="/facciate-cotto-pietra-firenze.html"><b>Facciate, cotto e pietra</b><small>Pulizia, protezione, muratura e facciate</small></a></li>
+          <li><a href="/oliveti-raccolta-olive-firenze.html"><b>Oliveti e raccolta olive</b><small>Potatura, raccolta e trinciatura</small></a></li>
+          <li><a href="/antizanzare-firenze.html"><b>Antizanzare</b><small>Trappole a CO₂ e trattamenti mirati</small></a></li>
+          <li><a href="/luci-natalizie-firenze.html"><b>Luci di Natale e da esterno</b><small>Per case, ville, aziende ed eventi</small></a></li>
+          <li><a href="/prodotti-giardino-firenze.html"><b>Prodotti per il giardino</b><small>Terricci, concimi, vasi e case in legno</small></a></li>
+          <li><a href="/sculture-acciaio-firenze.html"><b>Sculture in acciaio</b><small>Opere su misura, catalogo in PDF</small></a></li>
+        </ul>
+        <a class="ms-tutti" href="#settori">Vedi tutti i settori →</a>
+      </details></li>
+      <!-- /menu-servizi-m -->
       <li><a href="#contatti">Contatti</a></li>
       <li id="menu-luci-mobile" hidden><a href="#luci-natale" style="color:var(--oro)">🎄 Luci di Natale</a></li>
       <li id="menu-olio-mobile" hidden><a href="#offerta-mese" style="color:var(--oro)">🫒 Olio nuovo</a></li>
-      <li><a href="#settori">Settori</a></li>
       <li><a href="#impresa">L'impresa</a></li>
       <li><a href="#metodo">Il metodo</a></li>
       <li><a href="#progettazione">Progettazione</a></li>
@@ -1376,5 +1449,23 @@ main > section { position: relative; }
   }
 })();
 </script>
+<!-- menu-servizi-js -->
+<script>
+/* menu a tendina Servizi: si chiude toccando fuori, scegliendo una voce o con Esc */
+(function () {
+  var tendine = Array.prototype.slice.call(document.querySelectorAll('details.menu-servizi'));
+  if (!tendine.length) return;
+  document.addEventListener('click', function (e) {
+    tendine.forEach(function (d) {
+      if (d.open && (!d.contains(e.target) || (e.target.closest && e.target.closest('.ms-pannello a')))) d.open = false;
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    tendine.forEach(function (d) { if (d.open) { d.open = false; d.querySelector('summary').focus(); } });
+  });
+})();
+</script>
+<!-- /menu-servizi-js -->
 </body>
 </html>
