@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Il Giglio Verde | Giardini ed esterni a Firenze e Bagno a Ripoli</title>
 <meta name="description" content="Progettazione con rendering, realizzazione e manutenzione di giardini ed esterni a Firenze e Bagno a Ripoli, per privati, ville, aziende e condomini. Dal 2011.">
-<link rel="canonical" href="https://www.giglioverde.com/">
+<link rel="canonical" href="https://giglioverde.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Il Giglio Verde">
 <meta property="og:locale" content="it_IT">
-<meta property="og:url" content="https://www.giglioverde.com/">
+<meta property="og:url" content="https://giglioverde.com/">
 <meta property="og:title" content="Il Giglio Verde | Giardini ed esterni a Firenze e Bagno a Ripoli">
 <meta property="og:description" content="Giardini ed esterni progettati con rendering, realizzati e seguiti nel tempo da un'unica impresa: verde, edilizia, campagna, antizanzare e luci da esterno a Firenze e Bagno a Ripoli. Dal 2011.">
-<meta property="og:image" content="https://www.giglioverde.com/og-image.jpg">
+<meta property="og:image" content="https://giglioverde.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Il giglio del marchio e il nome Il Giglio Verde">
@@ -26,13 +26,13 @@
 {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
-  "@id": "https://www.giglioverde.com/#ditta",
+  "@id": "https://giglioverde.com/#ditta",
   "name": "Il Giglio Verde",
   "legalName": "Il Giglio Verde SRLS",
   "vatID": "IT18448341000",
-  "url": "https://www.giglioverde.com/",
-  "logo": "https://www.giglioverde.com/Sito-icona-Android-512.png",
-  "image": "https://www.giglioverde.com/og-image.jpg",
+  "url": "https://giglioverde.com/",
+  "logo": "https://giglioverde.com/Sito-icona-Android-512.png",
+  "image": "https://giglioverde.com/og-image.jpg",
   "description": "Progettazione con rendering, realizzazione e manutenzione di giardini ed esterni a Bagno a Ripoli, Firenze Sud e nell'area fiorentina: verde, antizanzare, facciate, cotto e pietra, oliveti, luci da esterno per Natale ed eventi.",
   "telephone": "+39 328 721 7116",
   "email": "giglioverdefirenze@gmail.com",
@@ -115,7 +115,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Manutenzione giardini",
-          "url": "https://www.giglioverde.com/manutenzione-giardini-firenze.html"
+          "url": "https://giglioverde.com/manutenzione-giardini-firenze.html"
         }
       },
       {
@@ -123,7 +123,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Trattamenti antizanzare",
-          "url": "https://www.giglioverde.com/antizanzare-firenze.html"
+          "url": "https://giglioverde.com/antizanzare-firenze.html"
         }
       },
       {
@@ -131,7 +131,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Facciate, cotto e pietra",
-          "url": "https://www.giglioverde.com/facciate-cotto-pietra-firenze.html"
+          "url": "https://giglioverde.com/facciate-cotto-pietra-firenze.html"
         }
       },
       {
@@ -139,7 +139,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Gestione oliveti e raccolta olive",
-          "url": "https://www.giglioverde.com/oliveti-raccolta-olive-firenze.html"
+          "url": "https://giglioverde.com/oliveti-raccolta-olive-firenze.html"
         }
       },
       {
@@ -176,12 +176,12 @@
 <script>
 /* Stagioni della home, decise prima che la pagina si disegni:
    - "olio-stagione": olio nuovo in novembre, dicembre e gennaio;
-   - "luci-stagione": luci di Natale dal 1° novembre all'8 dicembre compreso (dal 9 dicembre la sezione si spegne da sola).
+   - "luci-stagione": luci di Natale dal 1° novembre all'Epifania (6 gennaio) compresa; dal 7 gennaio la sezione si spegne da sola.
    Le usano la testata (menu con voci in più) e lo script in fondo che mostra le sezioni. */
 (function () {
   var oggi = new Date(), m = oggi.getMonth() + 1, g = oggi.getDate(), cl = document.documentElement.classList;
   if (m === 11 || m === 12 || m === 1) cl.add('olio-stagione');
-  if (m === 11 || (m === 12 && g <= 8)) cl.add('luci-stagione');
+  if (m === 11 || m === 12 || (m === 1 && g <= 6)) cl.add('luci-stagione');
 })();
 </script>
 <style>
@@ -508,7 +508,7 @@ main > section { position: relative; }
   .olio-stagione .menu { display: none; }
   .olio-stagione .apri-menu { display: inline-flex; margin-left: 0; }
 }
-/* a novembre e fino all'8 dicembre c'e' anche la voce Luci di Natale: voci ancora un po' piu' strette e, sotto la larghezza indicata, il pulsante Menu */
+/* dal 1° novembre all'Epifania c'e' anche la voce Luci di Natale: voci ancora un po' piu' strette e, sotto la larghezza indicata, il pulsante Menu */
 .luci-stagione .menu { gap: clamp(14px, 1.2vw, 22px); }
 @media screen and (min-width: 1181px) and (max-width: 1320px) {
   .luci-stagione .menu { display: none; }
@@ -518,7 +518,7 @@ main > section { position: relative; }
 @media screen and (max-width: 900px) {
   .luci-natale { background: linear-gradient(160deg, #14241a 0%, #0b140e 100%); }
 }
-.luci-foto { margin-top: 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.luci-foto { margin-top: 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 10px; }
 .luci-foto figure { margin: 0; }
 .luci-foto img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 2px; display: block; }
 .luci-foto figcaption { font-size: 12.5px; line-height: 1.4; color: var(--crema-2); opacity: 0.6; margin-top: 5px; padding-left: 1px; }
@@ -648,7 +648,7 @@ main > section { position: relative; }
     <div class="fiore-vero" data-fotogrammi="120" data-fotogrammi-telefono="80" data-percorso="/img/fiore/" aria-hidden="true"><canvas></canvas></div>
   </section>
 
-  <!-- LUCI DI NATALE: lo script in fondo alla pagina la mostra ogni anno dal 1° novembre all'8 dicembre -->
+  <!-- LUCI DI NATALE: lo script in fondo alla pagina la mostra ogni anno dal 1° novembre all'Epifania (6 gennaio) -->
   <section class="sez offerta-mese luci-natale" id="luci-natale" aria-labelledby="luci-titolo" hidden>
     <div class="wrap">
 
@@ -666,6 +666,10 @@ main > section { position: relative; }
       <p class="offerta-nota-disponibilita" style="margin-top:14px">Sopralluogo e preventivo gratuiti</p>
 
       <div class="luci-foto" aria-label="Alcuni nostri lavori di Natale">
+        <figure>
+          <img src="/img/lavori/luci-negozio-facciata.webp" alt="Facciata di un negozio con tende luminose e decorazioni natalizie" width="853" height="640" loading="lazy">
+          <figcaption>Tende di luci sulla facciata di un negozio</figcaption>
+        </figure>
         <figure>
           <img src="/img/lavori/luci-albero-ristorante.webp" alt="Albero di luce bianco caldo sul banco di un ristorante con volte in mattoni e pietra" width="480" height="640" loading="lazy">
           <figcaption>Albero di luce in sala</figcaption>
@@ -1344,12 +1348,12 @@ main > section { position: relative; }
     if (vDesktop) vDesktop.removeAttribute('hidden');
     if (vMobile)  vMobile.removeAttribute('hidden');
   }
-  /* Luci di Natale: dal 1° novembre all'8 dicembre (classe "luci-stagione" messa in testa alla pagina) */
+  /* Luci di Natale: dal 1° novembre all'Epifania (classe "luci-stagione" messa in testa alla pagina) */
   if (document.documentElement.classList.contains('luci-stagione')) {
     var sezLuci = document.getElementById('luci-natale');
     if (sezLuci) sezLuci.removeAttribute('hidden');
     var annoLuci = document.getElementById('luci-anno');
-    if (annoLuci) annoLuci.textContent = oggi.getFullYear();
+    if (annoLuci) annoLuci.textContent = oggi.getFullYear() - (oggi.getMonth() === 0 ? 1 : 0); /* a gennaio vale il Natale appena passato */
     ['menu-luci-desktop', 'menu-luci-mobile'].forEach(function (id) {
       var voce = document.getElementById(id);
       if (voce) voce.removeAttribute('hidden');
