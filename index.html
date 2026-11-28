@@ -146,6 +146,14 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
+          "name": "Vendita legna da ardere, spaccatura e consegna a domicilio",
+          "url": "https://giglioverde.com/legna-da-ardere-firenze.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
           "name": "Luci da esterno per Natale ed eventi"
         }
       },
@@ -163,6 +171,35 @@
           "name": "Sculture e opere in acciaio su misura",
           "url": "https://giglioverde.com/sculture-acciaio-firenze.html"
         }
+      },
+      {
+        "@type": "Offer",
+        "url": "https://giglioverde.com/#offerta-mese",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "Olio extravergine di oliva toscano nuovo 2026",
+          "description": "Olio extravergine di produzione propria: olive raccolte a mano e frante lo stesso giorno, acidità 0,09%, polifenoli 635 mg/kg.",
+          "image": "https://giglioverde.com/img/olio/olive-verdi-frantoio.webp",
+          "brand": {
+            "@type": "Brand",
+            "name": "Il Giglio Verde"
+          }
+        },
+        "price": "12.00",
+        "priceCurrency": "EUR",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "12.00",
+          "priceCurrency": "EUR",
+          "referenceQuantity": {
+            "@type": "QuantitativeValue",
+            "value": 1,
+            "unitCode": "LTR"
+          }
+        },
+        "availability": "https://schema.org/LimitedAvailability",
+        "validFrom": "2026-11-28",
+        "priceValidUntil": "2026-12-31"
       }
     ]
   }
@@ -536,6 +573,11 @@ main > section { position: relative; }
 @keyframes olio-pulsa { 0%,100%{box-shadow:0 0 0 3px rgba(224,189,116,0.22)} 50%{box-shadow:0 0 0 5px rgba(224,189,116,0.08)} }
 .offerta-titolo { margin-top: 14px; font-size: clamp(30px, 2.8vw, 44px); line-height: 1.06; letter-spacing: -0.01em; color: var(--crema); }
 .offerta-lead { margin-top: 14px; font-size: 16.5px; line-height: 1.68; color: var(--crema-2); }
+.offerta-prezzo { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 18px 22px; border: 1px solid var(--linea-oro); border-radius: 14px; background: rgba(224,189,116,0.08); max-width: 520px; }
+.offerta-prezzo .prezzo-mese { width: 100%; font-family: var(--serif); font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--oro); }
+.offerta-prezzo strong { font-family: var(--serif); font-weight: 400; font-size: clamp(40px, 3.6vw, 54px); line-height: 1; color: var(--oro); }
+.offerta-prezzo .prezzo-unita { font-size: 18px; color: var(--crema); }
+.offerta-prezzo .prezzo-nota { width: 100%; margin-top: 6px; font-size: 14px; color: var(--crema-2); }
 
 /* griglia foto olive */
 .olio-foto { margin-top: 32px; display: grid; gap: 10px; }
@@ -654,6 +696,7 @@ main > section { position: relative; }
                 <li><a href="/manutenzione-giardini-firenze.html"><b>Manutenzione giardini</b><small>Prati, siepi, potature e cura annuale</small></a></li>
                 <li><a href="/facciate-cotto-pietra-firenze.html"><b>Facciate, cotto e pietra</b><small>Pulizia, protezione, muratura e facciate</small></a></li>
                 <li><a href="/oliveti-raccolta-olive-firenze.html"><b>Oliveti e raccolta olive</b><small>Potatura, raccolta e trinciatura</small></a></li>
+                <li><a href="/legna-da-ardere-firenze.html"><b>Legna da ardere</b><small>Vendita, spaccatura e consegna</small></a></li>
                 <li><a href="/antizanzare-firenze.html"><b>Antizanzare</b><small>Trappole a CO₂ e trattamenti mirati</small></a></li>
                 <li><a href="/luci-natalizie-firenze.html"><b>Luci di Natale e da esterno</b><small>Per case, ville, aziende ed eventi</small></a></li>
                 <li><a href="/prodotti-giardino-firenze.html"><b>Prodotti per il giardino</b><small>Terricci, concimi, vasi e case in legno</small></a></li>
@@ -691,6 +734,7 @@ main > section { position: relative; }
           <li><a href="/manutenzione-giardini-firenze.html"><b>Manutenzione giardini</b><small>Prati, siepi, potature e cura annuale</small></a></li>
           <li><a href="/facciate-cotto-pietra-firenze.html"><b>Facciate, cotto e pietra</b><small>Pulizia, protezione, muratura e facciate</small></a></li>
           <li><a href="/oliveti-raccolta-olive-firenze.html"><b>Oliveti e raccolta olive</b><small>Potatura, raccolta e trinciatura</small></a></li>
+          <li><a href="/legna-da-ardere-firenze.html"><b>Legna da ardere</b><small>Vendita, spaccatura e consegna</small></a></li>
           <li><a href="/antizanzare-firenze.html"><b>Antizanzare</b><small>Trappole a CO₂ e trattamenti mirati</small></a></li>
           <li><a href="/luci-natalizie-firenze.html"><b>Luci di Natale e da esterno</b><small>Per case, ville, aziende ed eventi</small></a></li>
           <li><a href="/prodotti-giardino-firenze.html"><b>Prodotti per il giardino</b><small>Terricci, concimi, vasi e case in legno</small></a></li>
@@ -794,9 +838,10 @@ main > section { position: relative; }
       <span class="offerta-badge">Offerta del mese</span>
       <h2 class="offerta-titolo" id="offerta-titolo">Olio nuovo <span id="offerta-anno"></span> — disponibile ora</h2>
       <p class="offerta-lead">Extravergine toscano di produzione propria. Raccolto a mano, franto lo stesso giorno. I numeri parlano da soli.</p>
+      <p class="offerta-prezzo"><span class="prezzo-mese">Offerta mese di Dicembre</span><strong>12&nbsp;€</strong><span class="prezzo-unita">al litro</span><span class="prezzo-nota">Fino ad esaurimento</span></p>
 
       <div class="offerta-cta" style="margin-top:22px">
-        <a class="btn btn-oro" href="https://wa.me/393287217116?text=Ciao%20Tommaso%2C%20vorrei%20informazioni%20sull'olio%20nuovo%20del%20Giglio%20Verde." target="_blank" rel="noopener">
+        <a class="btn btn-oro" href="https://wa.me/393287217116?text=Ciao%20Tommaso%2C%20vorrei%20ordinare%20l'olio%20nuovo%20del%20Giglio%20Verde%20(offerta%20di%20dicembre%2C%2012%20%E2%82%AC%20al%20litro)." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.857L.057 23.882a.5.5 0 0 0 .613.613l6.054-1.479A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 0 1-5.014-1.376l-.359-.214-3.724.909.934-3.628-.234-.373A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
           Scrivi su WhatsApp
         </a>
@@ -859,7 +904,7 @@ main > section { position: relative; }
 
       <!-- CTA -->
       <div class="offerta-cta">
-        <a class="btn btn-oro" href="https://wa.me/393287217116?text=Ciao%20Tommaso%2C%20vorrei%20informazioni%20sull'olio%20nuovo%20del%20Giglio%20Verde." target="_blank" rel="noopener">
+        <a class="btn btn-oro" href="https://wa.me/393287217116?text=Ciao%20Tommaso%2C%20vorrei%20ordinare%20l'olio%20nuovo%20del%20Giglio%20Verde%20(offerta%20di%20dicembre%2C%2012%20%E2%82%AC%20al%20litro)." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.857L.057 23.882a.5.5 0 0 0 .613.613l6.054-1.479A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 0 1-5.014-1.376l-.359-.214-3.724.909.934-3.628-.234-.373A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
           Scrivi su WhatsApp
         </a>
@@ -888,7 +933,7 @@ main > section { position: relative; }
         <article class="settore">
           <span class="etichetta">Campagna</span>
           <h3><a href="/oliveti-raccolta-olive-firenze.html">Oliveti e terreni</a></h3>
-          <ul><li>Gestione e potatura degli oliveti</li><li>Raccolta delle olive</li><li>Trinciatura dei campi e olio nostro</li></ul>
+          <ul><li>Gestione e potatura degli oliveti</li><li>Raccolta delle olive</li><li>Trinciatura dei campi e olio nostro</li><li><a href="/legna-da-ardere-firenze.html">Legna da ardere: vendita, spaccatura e consegna a domicilio</a></li></ul>
         </article>
         <article class="settore">
           <span class="etichetta">Antizanzare</span>
@@ -1077,6 +1122,7 @@ main > section { position: relative; }
             <option>Antizanzare</option>
             <option>Edilizia e Facciate</option>
             <option>Campagna e Oliveti</option>
+            <option>Legna da ardere e spaccatura</option>
             <option>Luci Natalizie</option>
             <option>Prodotti per il giardino</option>
             <option>Sculture in acciaio</option>
@@ -1475,5 +1521,14 @@ main > section { position: relative; }
 })();
 </script>
 <!-- /menu-servizi-js -->
+<script>
+  // offerta olio di dicembre: dal 1° gennaio 2027 il riquadro del prezzo sparisce e WhatsApp torna al messaggio normale
+  (function () {
+    if (new Date() < new Date(2027, 0, 1)) return;
+    var p = document.querySelector('.offerta-prezzo'); if (p) p.remove();
+    var t = 'https://wa.me/393287217116?text=' + encodeURIComponent("Ciao Tommaso, vorrei informazioni sull'olio nuovo del Giglio Verde.");
+    document.querySelectorAll('a[href*="offerta%20di%20dicembre"]').forEach(function (a) { a.href = t; });
+  })();
+</script>
 </body>
 </html>
